@@ -1,0 +1,35 @@
+{
+  "ignore": [
+    "node_modules/**",
+    ".git/**",
+    "dist/**",
+    "build/**",
+    "coverage/**",
+    "test/fixtures/**"
+  ],
+  "thresholds": {
+    "minHealthScore": 70,
+    "maxCycles": 0,
+    "maxDistanceFromMainSequence": 0.85
+  },
+  "rules": [
+    {
+      "name": "utils-must-be-pure",
+      "description": "Shared utilities cannot depend on higher-level modules",
+      "from": "src/utils/**",
+      "forbid": ["src/parsers/**", "src/graph/**", "src/rules/**", "src/analyzer/**", "src/reporters/**", "src/server/**", "src/cli/**"]
+    },
+    {
+      "name": "graph-no-server-or-cli",
+      "description": "Graph engine must stay decoupled from transport and CLI layers",
+      "from": "src/graph/**",
+      "forbid": ["src/server/**", "src/cli/**", "src/parsers/**"]
+    },
+    {
+      "name": "parsers-no-graph-or-server",
+      "description": "Parsers must remain independent of graph, server, and CLI",
+      "from": "src/parsers/**",
+      "forbid": ["src/graph/**", "src/server/**", "src/cli/**", "src/rules/**"]
+    }
+  ]
+}

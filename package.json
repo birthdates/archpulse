@@ -1,0 +1,34 @@
+{
+  "name": "archpulse",
+  "version": "1.0.0",
+  "description": "Interactive codebase architecture analyzer, circular-dependency detector, blast-radius simulator, and CI boundary gate.",
+  "type": "module",
+  "bin": {
+    "archpulse": "./bin/archpulse.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./bin/archpulse.js",
+    "test": "node --test test/**/*.test.js",
+    "check:arch": "node ./bin/archpulse.js check .",
+    "serve": "node ./bin/archpulse.js serve ."
+  },
+  "keywords": [
+    "architecture",
+    "dependency-graph",
+    "static-analysis",
+    "circular-dependencies",
+    "blast-radius",
+    "coupling",
+    "sarif",
+    "cli",
+    "developer-tools"
+  ],
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

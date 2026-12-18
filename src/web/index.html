@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArchPulse — Interactive Architecture Workbench</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <strong>ArchPulse</strong>
+      <span class="muted">Architecture Workbench</span>
+    </div>
+    <div class="kpi-strip" id="kpiStrip"></div>
+    <div class="actions">
+      <button id="rescanBtn" class="btn btn-primary">Re-scan</button>
+      <a href="/api/export?format=svg" class="btn">SVG</a>
+      <a href="/api/export?format=mermaid" class="btn">Mermaid</a>
+      <a href="/api/export?format=sarif" class="btn">SARIF</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <div class="panel-header">
+        <input id="searchInput" type="search" placeholder="Filter modules..." />
+        <select id="groupFilter">
+          <option value="ALL">All layers</option>
+        </select>
+      </div>
+
+      <section class="sidebar-section">
+        <h3>Modules (<span id="moduleCount">0</span>)</h3>
+        <ul id="moduleList" class="list"></ul>
+      </section>
+
+      <section class="sidebar-section">
+        <h3>Cycles & Violations</h3>
+        <ul id="issueList" class="list"></ul>
+      </section>
+    </aside>
+
+    <section class="canvas-pane">
+      <div class="canvas-toolbar">
+        <span class="hint">Drag nodes • Scroll to zoom • Click node for Blast Radius</span>
+        <button id="resetZoomBtn" class="btn btn-sm">Reset View</button>
+      </div>
+      <canvas id="graphCanvas"></canvas>
+    </section>
+
+    <aside class="inspector">
+      <section class="inspector-card">
+        <h3>Module Inspector</h3>
+        <div id="nodeInspector" class="empty-state">Click any module in the graph or list to inspect coupling metrics and blast radius.</div>
+      </section>
+
+      <section class="inspector-card">
+        <h3>What-If Edge Simulator</h3>
+        <div id="simSummary" class="muted">Select a module and toggle outgoing edges to simulate breaking dependencies.</div>
+        <ul id="simEdgeList" class="list compact"></ul>
+      </section>
+
+      <section class="inspector-card">
+        <h3>Main Sequence (I vs A)</h3>
+        <svg id="mainSeqChart" viewBox="0 0 260 220" class="chart-svg"></svg>
+      </section>
+    </aside>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

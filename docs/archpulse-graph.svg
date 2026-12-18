@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4090" height="514" viewBox="0 0 4090 514">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-cycle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ef4444"/>
+    </marker>
+  </defs>
+<rect width="4090" height="514" fill="url(#bg)" rx="12"/>
+<text x="40" y="40" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">ArchPulse Architecture Map</text>
+<text x="40" y="64" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">33 modules • 52 edges • 0 cycles • 0 violations</text>
+<rect x="3910" y="22" width="140" height="44" rx="8" fill="#1e293b" stroke="#22c55e" stroke-width="1.5"/>
+<text x="3980" y="49" text-anchor="middle" fill="#22c55e" font-family="ui-monospace, monospace" font-size="16" font-weight="700">Health 85/100</text>
+<text x="40" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">bin/archpulse.js</text>
+<text x="310" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/analyzer</text>
+<text x="580" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/cli</text>
+<text x="850" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/graph</text>
+<text x="1120" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/index.js</text>
+<text x="1390" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/parsers</text>
+<text x="1660" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/reporters</text>
+<text x="1930" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/rules</text>
+<text x="2200" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/server</text>
+<text x="2470" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/utils</text>
+<text x="2740" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">src/web</text>
+<text x="3010" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">test/graph.test.js</text>
+<text x="3280" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">test/parsers.test.js</text>
+<text x="3550" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">test/rulesAndReporters.test.js</text>
+<text x="3820" y="118" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">test/serverAndCli.test.js</text>
+<path d="M 270 158 C 409.5 158, 440.5 158, 580 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 212 C 1408.5 212, 1601.5 212, 2470 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 212 C 922.5 212, 1007.5 158, 1390 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 212 C 679.5 212, 710.5 158, 850 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 212 C 1165.5 212, 1304.5 158, 1930 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 266 C 922.5 266, 1007.5 158, 1390 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 266 C 1408.5 266, 1601.5 212, 2470 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 266 C 1408.5 266, 1601.5 158, 2470 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 266 C 1165.5 266, 1304.5 158, 1930 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 266 C 643.5 266, 206.5 212, 310 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 158 C 643.5 158, 206.5 212, 310 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 540 158 C 643.5 158, 206.5 266, 310 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 810 158 C 1035 158, 85 158, 310 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 810 158 C 840 158, 820 158, 850 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 810 158 C 1192.5 158, 1277.5 158, 1660 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 810 158 C 1435.5 158, 1574.5 158, 2200 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1080 320 C 1183.5 320, 746.5 266, 850 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1080 320 C 1183.5 320, 746.5 212, 850 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1080 158 C 1183.5 158, 746.5 374, 850 374" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1080 158 C 1183.5 158, 746.5 266, 850 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1080 158 C 1183.5 158, 746.5 212, 850 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1080 158 C 1183.5 158, 746.5 320, 850 320" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1350 158 C 1818 158, -158 158, 310 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1350 158 C 1575 158, 625 158, 850 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1350 158 C 1611 158, 1669 158, 1930 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1350 158 C 1489.5 158, 1520.5 158, 1660 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1350 158 C 1732.5 158, 1817.5 158, 2200 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1620 158 C 1723.5 158, 1286.5 212, 1390 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1620 158 C 1723.5 158, 1286.5 266, 1390 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1620 158 C 1723.5 158, 1286.5 320, 1390 320" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1620 212 C 2002.5 212, 2087.5 212, 2470 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1890 158 C 1993.5 158, 1556.5 428, 1660 428" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1890 158 C 1993.5 158, 1556.5 212, 1660 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1890 158 C 1993.5 158, 1556.5 320, 1660 320" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1890 158 C 1993.5 158, 1556.5 266, 1660 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1890 158 C 1993.5 158, 1556.5 374, 1660 374" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 1890 428 C 2151 428, 2209 266, 2470 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2160 158 C 2263.5 158, 1826.5 212, 1930 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2160 158 C 2263.5 158, 1826.5 266, 1930 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2160 266 C 2299.5 266, 2330.5 158, 2470 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2430 158 C 3384 158, -644 158, 310 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2430 158 C 3141 158, 139 158, 850 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2430 158 C 2776.5 158, 1313.5 158, 1660 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 2700 212 C 2803.5 212, 2366.5 158, 2470 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 3240 158 C 4315.5 158, -225.5 158, 850 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 3510 158 C 4464 158, 436 212, 1390 212" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 3510 158 C 4464 158, 436 266, 1390 266" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 3510 158 C 4464 158, 436 320, 1390 320" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 3780 158 C 5341.5 158, -1251.5 158, 310 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 3780 158 C 4734 158, 706 158, 1660 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 4050 158 C 4882.5 158, 1367.5 158, 2200 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<path d="M 4050 158 C 5611.5 158, -981.5 158, 580 158" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.55" marker-end="url(#arrow)"/>
+<rect x="40" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="52" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">archpulse.js</text>
+<text x="52" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:1 blast:0</text>
+<rect x="310" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="322" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">index.js</text>
+<text x="322" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:4 out:2 blast:6</text>
+<rect x="310" y="192" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="322" y="210" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">analyzeProject.js</text>
+<text x="322" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:4 blast:8</text>
+<rect x="310" y="246" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="322" y="264" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">diffAnalyzer.js</text>
+<text x="322" y="278" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:5 blast:7</text>
+<rect x="580" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="592" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">cli.js</text>
+<text x="592" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:4 blast:2</text>
+<rect x="850" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="862" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">index.js</text>
+<text x="862" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:5 out:4 blast:10</text>
+<rect x="850" y="192" width="230" height="40" rx="7" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="862" y="210" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">metrics.js</text>
+<text x="862" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:0 blast:12</text>
+<rect x="850" y="246" width="230" height="40" rx="7" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="862" y="264" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">tarjan.js</text>
+<text x="862" y="278" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:0 blast:12</text>
+<rect x="850" y="300" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="862" y="318" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">blastRadius.js</text>
+<text x="862" y="332" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:2 blast:11</text>
+<rect x="850" y="354" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="862" y="372" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">DependencyGraph.js</text>
+<text x="862" y="386" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:11</text>
+<rect x="1120" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1132" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">index.js</text>
+<text x="1132" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:5 blast:0</text>
+<rect x="1390" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1402" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">index.js</text>
+<text x="1402" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:3 blast:9</text>
+<rect x="1390" y="192" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1402" y="210" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">jsParser.js</text>
+<text x="1402" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:1 blast:11</text>
+<rect x="1390" y="246" width="230" height="40" rx="7" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="1402" y="264" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">pythonParser.js</text>
+<text x="1402" y="278" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:0 blast:11</text>
+<rect x="1390" y="300" width="230" height="40" rx="7" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="1402" y="318" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">rustParser.js</text>
+<text x="1402" y="332" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:2 out:0 blast:11</text>
+<rect x="1660" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1672" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">index.js</text>
+<text x="1672" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:4 out:5 blast:6</text>
+<rect x="1660" y="192" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1672" y="210" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">json.js</text>
+<text x="1672" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:7</text>
+<rect x="1660" y="246" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1672" y="264" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">mermaid.js</text>
+<text x="1672" y="278" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:7</text>
+<rect x="1660" y="300" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1672" y="318" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">sarif.js</text>
+<text x="1672" y="332" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:7</text>
+<rect x="1660" y="354" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1672" y="372" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">svg.js</text>
+<text x="1672" y="386" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:7</text>
+<rect x="1660" y="408" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1672" y="426" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">terminal.js</text>
+<text x="1672" y="440" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:1 blast:7</text>
+<rect x="1930" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1942" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">index.js</text>
+<text x="1942" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:3 out:2 blast:9</text>
+<rect x="1930" y="192" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1942" y="210" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">configLoader.js</text>
+<text x="1942" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:10</text>
+<rect x="1930" y="246" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="1942" y="264" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">ruleEngine.js</text>
+<text x="1942" y="278" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:1 blast:10</text>
+<rect x="2200" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="2212" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">server.js</text>
+<text x="2212" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:3 out:3 blast:4</text>
+<rect x="2470" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="2482" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">glob.js</text>
+<text x="2482" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:3 out:0 blast:15</text>
+<rect x="2470" y="192" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="2482" y="210" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">fsWalker.js</text>
+<text x="2482" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:3 out:1 blast:12</text>
+<rect x="2470" y="246" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="2482" y="264" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">ansi.js</text>
+<text x="2482" y="278" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:1 out:0 blast:8</text>
+<rect x="2740" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="2752" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">app.js</text>
+<text x="2752" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:0 blast:0</text>
+<rect x="3010" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="3022" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">graph.test.js</text>
+<text x="3022" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:1 blast:0</text>
+<rect x="3280" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="3292" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">parsers.test.js</text>
+<text x="3292" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:3 blast:0</text>
+<rect x="3550" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="3562" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">rulesAndReporters.test.js</text>
+<text x="3562" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:2 blast:0</text>
+<rect x="3820" y="138" width="230" height="40" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+<text x="3832" y="156" fill="#f1f5f9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">serverAndCli.test.js</text>
+<text x="3832" y="170" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">in:0 out:2 blast:0</text>
+</svg>
